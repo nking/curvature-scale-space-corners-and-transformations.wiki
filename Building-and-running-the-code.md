@@ -46,7 +46,7 @@ the jar soon.  Currently, the corner detector is enabled.
 
 <b>For example, to run the corner detector on one of the frequently seen computer
 vision images:</b>
->
-> java -classpath dist/scalespace.jar algorithms.imageProcessing.CMDLineCornerDetector -image1=testresources/house.gif  -mark_image -include_edges
->
-> it will print to the screen the path to the output file
+
+java -classpath dist/scalespace.jar algorithms.imageProcessing.CMDLineCornerDetector -mark_image -include_edges image1=testresources/house.gif
+
+It will print to the screen the path to the output file.
