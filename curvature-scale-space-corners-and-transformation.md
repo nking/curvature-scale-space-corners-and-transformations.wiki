@@ -1,1 +1,0 @@
-the main wiki is at [github.io](http://nking.github.io/curvature-scale-space-corners-and-transformations/)
