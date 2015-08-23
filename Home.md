@@ -1,1 +1,1 @@
-Welcome to the curvature-scale-space-corners-and-transformations wiki!
+the main wiki is at [github.io](http://nking.github.io/curvature-scale-space-corners-and-transformations/)
